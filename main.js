@@ -1,0 +1,13 @@
+{
+  "name": "employee-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@apollo/server": "...",
+    "graphql": "..."
+  }
+}   
